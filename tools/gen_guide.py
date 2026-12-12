@@ -1818,7 +1818,7 @@ def _routes_sections(bus):
         if rows:
             secs.append(("요금", "", _table(["지역", "성인 현금", "성인 카드", "청소년 카드", "어린이 카드", "환승"], rows)))
     note = bus.get("note")
-    if isinstance(note, str) and note.strip():
+    if isinstance(note, str) and note.strip() and not any(t == "안내" for t, _n, _h in secs):
         secs.append(("안내", "", f'<p class="desc">{esc(note)}</p>'))
     return secs
 
