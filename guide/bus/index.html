@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남원시 버스노선표 — 시내버스 141개 노선 | 남원시 생활정보</title>
+<meta name="description" content="남원시 시내버스 141개 노선의 기점·종점을 표로 정리했습니다. 노선마다 카카오맵 노선 보기 링크를 달아 정류장과 실시간 위치를 지도에서 볼 수 있습니다. 남원시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/namwon/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="남원시 버스노선표 — 시내버스 141개 노선 | 남원시 생활정보">
+<meta property="og:description" content="남원시 시내버스 141개 노선의 기점·종점을 표로 정리했습니다. 노선마다 카카오맵 노선 보기 링크를 달아 정류장과 실시간 위치를 지도에서 볼 수 있습니다. 남원시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.">
+<meta property="og:url" content="https://seosan-info.github.io/namwon/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "남원시 생활정보", "item": "https://seosan-info.github.io/namwon/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/namwon/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/namwon/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 남원시 생활정보 열기</a>
+<p class="site">남원시 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>남원시 버스노선표 — 시내버스 141개 노선</h1>
+<p class="lead">남원시 시내버스 141개 노선의 기점·종점을 표로 정리했습니다. 노선마다 카카오맵 노선 보기 링크를 달아 정류장과 실시간 위치를 지도에서 볼 수 있습니다. 남원시 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. 시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>터미널 안내</h2>
+<p class="desc">남원공용버스터미널 — 전북특별자치도 남원시 용성로 109 · 063-633-0807 · 2026. 12. 12.</p>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 141개입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 남원시(35050) 경유정류소 · 카카오맵 버스노선. 정류장별 경유 순서는 출처 자료에 없어 싣지 않았고, 노선마다 카카오맵 노선 보기 링크를 달았습니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th></tr></thead><tbody>
+<tr><td class="cell">2-254</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-220</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-232</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-341</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-164</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-340</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-524</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">1-134</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-102</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-174</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-344</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-1-100</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-1-220</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-251</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-253</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">5-2-540</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-540</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">1-141</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-112</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-2-321</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">6-215</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">6-1-212</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-260</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-250</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-213</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">1-131</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-161</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-511</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-523</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-150</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">6-2-211</td><td class="cell">일반버스</td><td class="cell">이그린아파트</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-231</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-221</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-4-251</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">5-3-540</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-101</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-3-322</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-110</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-111</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-282</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-232</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-3-291</td><td class="cell">일반버스</td><td class="cell">월락삼거리</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-1-281</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-295</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">1-142</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-181</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-252</td><td class="cell">일반버스</td><td class="cell">이그린아파트</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-1-280</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-242</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2-216</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-292</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-1-101</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-294</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">6-2-214</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-220</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">8-112</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">성원고</td></tr>
+<tr><td class="cell">3-162</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-130</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-170</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">252-521</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">의료원</td></tr>
+<tr><td class="cell">5-1-321</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-3-116</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">성원고</td></tr>
+<tr><td class="cell">5-120</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-141</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-343</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-1-243</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-1-282</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-290</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">3-170</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-522</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">1-3-120</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-342</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">6-2-213</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-292</td><td class="cell">일반버스</td><td class="cell">월락삼거리</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">200-281</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">5-2-322</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-134</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-172</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-152</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-210</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-291</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-293</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">200-260</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">8-120</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">성원고</td></tr>
+<tr><td class="cell">4-345</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-1-111</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">8-150</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">성원고</td></tr>
+<tr><td class="cell">3-160</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-4-242</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">200-255</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">300-523</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">한우물</td></tr>
+<tr><td class="cell">5-132</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">7-1-281</td><td class="cell">일반버스</td><td class="cell">시외고속버스터미널</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">6-4-211</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">200-242</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">5-1-176</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-163</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">6-4-213</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-280</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">3-171</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-173</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-3-290</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-290</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-221</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">5-1-521</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">4-346</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">1-112</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-541</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-233</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">001-282</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-151</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-175</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-2-10</td><td class="cell">일반버스</td><td class="cell">월락삼거리</td><td class="cell">월락삼거리</td></tr>
+<tr><td class="cell">2-255</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">200-296</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">9-8-1-321</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">성원고</td></tr>
+<tr><td class="cell">1-521</td><td class="cell">일반버스</td><td class="cell">남원여객</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">6-1-243</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">2-296</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">200-250</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">시외버스터미널</td></tr>
+<tr><td class="cell">4-110</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">700</td><td class="cell">일반버스</td><td class="cell">제일고등학교</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">702</td><td class="cell">일반버스</td><td class="cell">제일고등학교</td><td class="cell">남원역</td></tr>
+<tr><td class="cell">800</td><td class="cell">일반버스</td><td class="cell">이그린아파트</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">801</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">제일고등학교</td></tr>
+<tr><td class="cell">802</td><td class="cell">일반버스</td><td class="cell">제일고등학교</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">803</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">804</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">805</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">806</td><td class="cell">일반버스</td><td class="cell">남원중학교</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">807</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원중학교</td></tr>
+<tr><td class="cell">808</td><td class="cell">일반버스</td><td class="cell">남원중학교</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">809</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">9-712</td><td class="cell">일반버스</td><td class="cell">남원중학교</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">2-4-280</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원의료원</td></tr>
+<tr><td class="cell">2</td><td class="cell">일반버스</td><td class="cell">남원여고</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">711</td><td class="cell">일반버스</td><td class="cell">제일고등학교</td><td class="cell">이그린아파트</td></tr>
+<tr><td class="cell">001-706</td><td class="cell">일반버스</td><td class="cell">남원여고</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3-2</td><td class="cell">일반버스</td><td class="cell">남원여고</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">3</td><td class="cell">일반버스</td><td class="cell">남원의료원</td><td class="cell">남원여객</td></tr>
+<tr><td class="cell">810</td><td class="cell">일반버스</td><td class="cell">남원역</td><td class="cell">남원역</td></tr>
+</tbody></table></div>
+<h2>노선별 노선 보기</h2>
+<h3>노선별 노선 보기</h3>
+<p class="desc">정류장 순서 대신 노선마다 카카오맵 링크를 달았습니다. 지도에서 정류장과 실시간 위치를 볼 수 있습니다.</p>
+<p class="nm" style="margin-top:10px">2-254번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-254%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-220번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-220%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-232번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-232%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-341번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-341%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-164번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-164%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-340번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-340%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-524번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-524%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-134번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-134%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-102번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-102%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-174번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-174%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-344번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-344%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-1-100번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-1-100%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-1-220번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-1-220%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-251번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-251%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-253번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-253%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-2-540번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-2-540%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-540번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-540%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-141번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-141%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-112번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-112%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-2-321번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-2-321%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-215번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-215%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-1-212번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-1-212%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-260번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-260%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-250번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-250%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-213번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-213%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-131번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-131%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-161번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-161%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-511번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-511%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-523번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-523%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-150번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-150%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-2-211번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-2-211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-231번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-231%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-221번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-221%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-4-251번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-4-251%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-3-540번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-3-540%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-101번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-101%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-3-322번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-3-322%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-110번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-110%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-111번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-111%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-282번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-282%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-232번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-232%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-3-291번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-3-291%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-1-281번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-1-281%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-295번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-295%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-142번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-142%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-181번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-181%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-252번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-252%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-1-280번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-1-280%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-242번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-242%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-216번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-216%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-292번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-292%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-1-101번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-1-101%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-294번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-294%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-2-214번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-2-214%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-220번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-220%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">8-112번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%208-112%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-162번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-162%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-130번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-130%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-170번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-170%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">252-521번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20252-521%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-321번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-321%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-3-116번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-3-116%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-120번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-120%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-141번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-141%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-343번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-343%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-1-243번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-1-243%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-1-282번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-1-282%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-290번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-290%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-170번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-170%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-522번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-522%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-3-120번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-3-120%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-342번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-342%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-2-213번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-2-213%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-292번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-292%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-281번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-281%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-2-322번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-2-322%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-134번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-134%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-172번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-172%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-152번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-152%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-210번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-210%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-291번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-291%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-293번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-293%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-260번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-260%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">8-120번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%208-120%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-345번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-345%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-1-111번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-1-111%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">8-150번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%208-150%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-160번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-160%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-4-242번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-4-242%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-255번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-255%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">300-523번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20300-523%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-132번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-132%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">7-1-281번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%207-1-281%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-4-211번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-4-211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-242번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-242%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-176번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-176%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-163번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-163%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-4-213번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-4-213%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-280번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-280%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-171번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-171%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-173번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-173%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-3-290번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-3-290%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-290번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-290%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-221번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-221%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">5-1-521번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%205-1-521%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-346번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-346%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-112번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-112%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-541번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-541%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-233번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-233%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">001-282번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20001-282%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-151번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-151%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-175번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-175%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-2-10번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-2-10%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-255번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-255%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-296번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-296%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">9-8-1-321번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%209-8-1-321%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">1-521번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%201-521%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">6-1-243번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%206-1-243%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-296번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-296%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">200-250번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20200-250%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">4-110번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%204-110%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">700번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20700%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">702번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20702%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">800번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20800%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">801번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20801%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">802번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20802%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">803번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20803%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">804번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20804%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">805번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20805%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">806번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20806%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">807번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20807%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">808번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20808%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">809번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20809%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">9-712번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%209-712%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2-4-280번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202-4-280%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">2번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%202%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">711번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20711%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">001-706번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20001-706%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3-2번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203-2%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">3번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%203%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:10px">810번 <span class="meta">일반버스</span> <a href="https://map.kakao.com/?q=%EB%82%A8%EC%9B%90%20810%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/namwon/">🏠 남원시 생활정보</a></li><li><a href="https://seosan-info.github.io/namwon/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/namwon/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/namwon/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/namwon/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/namwon/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/namwon/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/namwon/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/namwon/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/namwon/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/namwon/guide/dong/">🏘️ 동·읍·면별 23곳</a></li>
+</ul>
+<p class="fine">남원시 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
