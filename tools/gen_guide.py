@@ -55,6 +55,17 @@ def slug_id(i: int) -> str:
     return f"g{i}"
 
 
+# ────────────────────────────────────────────────────────── 시외·고속 안내
+# 기차·시외버스 시간표를 싣지 않은 지역도 예매처 안내는 항상 남긴다(2026-12-13).
+TERM_NOTE = "출발 시각과 예매는 버스타고·티머니GO 등 공식 예매처에서 확인하세요."
+BOOK_LINKS = [
+    ("버스타고", "https://www.bustago.or.kr/newweb/kr/ticket/ticket.do"),
+    ("티머니GO", "https://intercitybus.tmoney.co.kr/"),
+    ("코버스", "https://www.kobus.co.kr/mrs/rotinf.do"),
+    ("코레일", "https://www.korail.com/ticket/main"),
+]
+
+
 # ────────────────────────────────────────────────────────── 동·읍·면 추출
 # 주소(도로명)·지번에서 동·읍·면을 뽑아 /guide/dong/{slug}/ 페이지를 만든다.
 _RO_CHO = ["g", "kk", "n", "d", "tt", "r", "m", "b", "pp", "s", "ss", "", "j", "jj",
@@ -1678,8 +1689,13 @@ def _routes_sections(bus):
     ti = bus.get("TERM_INFO")
     if isinstance(ti, dict) and ti.get("name"):
         info = " · ".join([x for x in (ti.get("addr"), ti.get("tel"), ti.get("date")) if x])
-        secs.append(("터미널 안내", "", f'<p class="desc">{esc(ti["name"])} — {esc(info)}</p>'
-                     + (f'<p class="links"><a href="{esc(ti["kakao"])}" target="_blank" rel="nofollow noopener">카카오맵</a></p>' if ti.get("kakao") else "")))
+        book = "".join(f'<a href="{esc(u)}" target="_blank" rel="nofollow noopener">{esc(lab)}</a>' for lab, u in BOOK_LINKS)
+        term_html = (f'<p class="desc">{esc(ti["name"])} — {esc(info)}</p>'
+                     + f'<p class="desc">{esc(TERM_NOTE)}</p>'
+                     + f'<p class="links">{book}</p>')
+        if ti.get("kakao"):
+            term_html += f'<p class="links"><a href="{esc(ti["kakao"])}" target="_blank" rel="nofollow noopener">카카오맵</a></p>'
+        secs.append(("터미널 안내 · 시외·고속·공항 예매처", "", term_html))
     tr = [x for x in (bus.get("TERM_ROUTES") or []) if isinstance(x, dict)]
     if tr:
         rows = []
@@ -1750,12 +1766,17 @@ def _routes_sections(bus):
             html += f'<p class="links"><a href="{esc(ferry["link"])}" target="_blank" rel="nofollow noopener">여객선 안내</a></p>'
         secs.append(("여객선 터미널", "", html))
 
-    # D) 군산 (city / term / info)
+    # D) 군산 (city / term / info) · 영암(농어촌버스 dest형)
     gc = [x for x in (bus.get("city") or []) if isinstance(x, dict)]
     if gc:
-        secs.append(("시내버스 노선", "", _table(
-            ["노선", "기점", "경유", "종점", "배차"],
-            [[c.get("no"), c.get("from"), c.get("via"), c.get("to"), c.get("head")] for c in gc])))
+        if any(c.get("dest") for c in gc):
+            secs.append(("시내·농어촌버스 노선", "국토교통부 TAGO에 등록된 노선의 기점·종점입니다.", _table(
+                ["노선", "기점·종점", "첫차", "막차", "구분"],
+                [[c.get("no"), c.get("dest"), c.get("first") or "-", c.get("last") or "-", c.get("type")] for c in gc])))
+        else:
+            secs.append(("시내버스 노선", "", _table(
+                ["노선", "기점", "경유", "종점", "배차"],
+                [[c.get("no"), c.get("from"), c.get("via"), c.get("to"), c.get("head")] for c in gc])))
     gt = [x for x in (bus.get("term") or []) if isinstance(x, dict)]
     if gt:
         secs.append(("시외·고속 노선", "", _table(
@@ -1815,9 +1836,16 @@ def build_bus_page(site: Site, tabs: list):
     has_inter = bool(term) or any(w in heads for w in ("시외", "고속", "공항", "여객선"))
     has_train = any(w in heads for w in ("기차", "열차", "KTX")) or any("기차" in str(r.get("kind") or "") for r in term)
 
+    city = [x for x in (bus.get("city") or []) if isinstance(x, dict)]
+    broot = bus.get("routes") if isinstance(bus.get("routes"), dict) else {}
+    n_routes = sum(len(v) for v in broot.values() if isinstance(v, list))
     what = []
     if rs:
         what.append(f"시내버스 {fmt(len(rs))}개 노선")
+    elif city:
+        what.append(f"시내·농어촌버스 {fmt(len(city))}개 노선")
+    elif n_routes:
+        what.append(f"시내·농어촌버스 {fmt(n_routes)}개 노선")
     if total_stops:
         what.append(f"정류장 {fmt(total_stops)}곳")
     if has_time:
@@ -1840,12 +1868,19 @@ def build_bus_page(site: Site, tabs: list):
             d += "노선마다 카카오맵 노선 보기 링크를 달아 정류장과 실시간 위치를 지도에서 볼 수 있습니다. "
         if has_time:
             d += "첫차·막차는 기점 출발 시각입니다. "
+    elif city:
+        d = f"{site.label} 시내·농어촌버스 {fmt(len(city))}개 노선의 기점·종점과 구분을 표로 정리했습니다. "
+        if any((c.get("first") or c.get("last")) for c in city):
+            d += "첫차·막차는 기점 출발 시각입니다. "
+        else:
+            d += "이 지역은 TAGO에 노선별 첫차·막차 시각이 없어 시각은 표시하지 않았습니다. "
+    elif n_routes:
+        d = f"{site.label} 시내·농어촌버스 {fmt(n_routes)}개 노선의 기점·종점과 첫차·막차를 표로 정리했습니다. "
     if term:
         kinds = [k for k in ("시외", "고속", "공항", "기차") if any(k in str(r.get("kind") or "") for r in term)]
         d += f"터미널·역에서 출발하는 {'·'.join(kinds) if kinds else '시외·고속'} 노선 {fmt(len(term))}개의 행선지·요금·출발 시각도 함께 실었습니다. "
     if not (has_inter or has_train):
-        d += (f"{site.label} 시외·고속버스와 기차 시간표는 아직 싣지 않았습니다. "
-              "시외버스는 출발 터미널 홈페이지나 교통 앱에서 확인하세요.")
+        d += f"{site.label} 시외·고속·공항버스 출발 시각은 아직 싣지 않았습니다. {TERM_NOTE}"
     h1 = f"{site.label} 버스노선표 — {what_txt}"
     desc = d
     lead = d
