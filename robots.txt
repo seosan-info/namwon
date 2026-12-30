@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/namwon/sitemap.xml
+Sitemap: https://today-local.com/namwon/sitemap.xml
